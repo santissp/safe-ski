@@ -10,6 +10,10 @@ give riders a clear visual cue based on the position of the chair.
 Our prototype used two ultrasonic sensors, two Raspberry Pi Pico boards and an
 RGB LED inside a laser-cut plywood and acrylic enclosure.
 
+<img src="https://github.com/user-attachments/assets/779a776d-e9a8-4ef9-a620-3998bd0b9112" width="360" alt="Safe Ski final plywood and acrylic enclosure showing its red LED signal" />
+
+*Original photograph of the team prototype in the red state.*
+
 ## How it works
 
 | Signal | Meaning |
