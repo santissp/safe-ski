@@ -14,6 +14,10 @@ We initially planned to use one sensor and switch the light directly from
 red to green. We changed to two sensors to give riders a preparation stage
 and to simulate a longer approach to the unload point.
 
+<img src="https://github.com/user-attachments/assets/e49e9644-60ca-469b-8b9b-cf6e75cedc3f" width="680" alt="Original prototype hardware with two Raspberry Pi Pico breadboards, ultrasonic sensors, LED and extension wiring" />
+
+*Original photograph of the two connected breadboards.*
+
 ## Signal logic
 
 ```mermaid
