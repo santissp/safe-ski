@@ -23,6 +23,10 @@ The drawing shows a 1:1 scale but does not explicitly label the units.
 | Height | 10.0000 |
 | Circular opening diameter | 4.0000 |
 
+<img src="https://github.com/user-attachments/assets/e557946d-2e7f-449d-86d3-227d6ceb8127" width="680" alt="Original AutoCAD front and side views with 4.0000 circular opening, 5.2500 depth and 10.0000 height" />
+
+*Detail from the original orthographic drawing, showing the enclosure front and side.*
+
 ## Final assembly
 
 We integrated the light enclosure with the ultrasonic sensor setup using
